@@ -1,0 +1,48 @@
+.page{display:flex;flex-direction:column;gap:20px;animation:fadeUp 0.5s ease both}
+.profileCard{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden}
+.banner{height:70px;border-bottom:1px solid}
+.profileBody{padding:0 22px 22px;display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.avatarWrap{margin-top:-32px;position:relative;flex-shrink:0}
+.avatar{width:68px;height:68px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font);font-weight:800;font-size:1.3rem;color:white;border:3px solid var(--bg2);box-shadow:0 4px 16px rgba(0,0,0,0.3);overflow:hidden}
+.avatarBtn{position:absolute;bottom:0;right:-2px;width:24px;height:24px;border-radius:50%;background:var(--accent);border:2px solid var(--bg2);color:white;font-size:0.65rem;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all 0.2s}
+.avatarBtn:hover{background:var(--accent2);transform:scale(1.1)}
+.avatarBtn:disabled{opacity:0.7;cursor:wait}
+.profileMeta{flex:1;padding-top:10px;min-width:0}
+.profileName{font-family:var(--font);font-size:1.3rem;font-weight:800;color:var(--text);margin-bottom:3px}
+.profileEmail{font-size:0.82rem;color:var(--text3);display:block;margin-bottom:8px}
+.profileBadges{display:flex;gap:7px;flex-wrap:wrap}
+.roleBadge{font-size:0.7rem;font-weight:700;padding:3px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:0.07em}
+.branchBadge{font-size:0.7rem;font-weight:500;padding:3px 10px;border-radius:20px;background:var(--surface);color:var(--text2);border:1px solid var(--border)}
+.profileStats{display:flex;align-items:center;gap:16px;padding-top:10px}
+.pStat{text-align:center}
+.pStatVal{font-family:var(--font);font-size:1.3rem;font-weight:800;color:var(--gold)}
+.pStatLbl{font-size:0.7rem;color:var(--text3);margin-top:2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:20px}
+.panelHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.panelTitle{font-family:var(--font);font-weight:700;font-size:0.9rem;color:var(--text)}
+.editBtn{background:var(--surface);border:1px solid var(--border);color:var(--text2);padding:5px 13px;border-radius:7px;font-size:0.78rem;cursor:pointer;transition:all 0.2s}
+.editBtn:hover{border-color:var(--accent);color:var(--accent)}
+.successBox,.errorBox{display:flex;gap:8px;align-items:center;border-radius:9px;padding:9px 13px;font-size:0.82rem;margin-bottom:12px;animation:fadeIn 0.3s ease}
+.successBox{background:rgba(16,185,129,0.07);border:1px solid rgba(16,185,129,0.22);color:#34d399}
+.errorBox{background:rgba(244,63,94,0.07);border:1px solid rgba(244,63,94,0.22);color:#f87171}
+.infoList{display:flex;flex-direction:column;gap:10px}
+.infoRow{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1px solid rgba(120,180,255,0.05)}
+.infoRow:last-child{border-bottom:none;padding-bottom:0}
+.infoL{font-size:0.72rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.05em}
+.infoV{font-size:0.85rem;color:var(--text);font-weight:500;max-width:220px;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.form{display:flex;flex-direction:column;gap:13px}
+.field{display:flex;flex-direction:column;gap:5px}
+.lbl{font-size:0.72rem;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:0.06em}
+.inp,.sel{background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:9px 12px;color:var(--text);font-size:0.875rem;font-family:var(--font-body);transition:all 0.2s;width:100%}
+.inp:focus,.sel:focus{border-color:var(--accent);background:var(--surface2);outline:none;box-shadow:0 0 0 3px rgba(79,142,247,0.1)}
+.inp::placeholder{color:var(--text3)}
+.sel{cursor:pointer;appearance:none}
+.sel option{background:var(--bg2)}
+.inputWrap{position:relative}
+.inputWithBtn{padding-right:40px}
+.eyeBtn{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;font-size:0.9rem;cursor:pointer;color:var(--text3)}
+.saveBtn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:white;padding:10px;border-radius:9px;font-size:0.875rem;font-weight:700;font-family:var(--font);transition:all 0.2s;display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;box-shadow:0 4px 12px rgba(79,142,247,0.2)}
+.saveBtn:hover{transform:translateY(-1px)}
+.adminNote{background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:14px;font-size:0.85rem;color:var(--text2);line-height:1.6}
+@media(max-width:768px){.grid2{grid-template-columns:1fr}.profileBody{flex-direction:column;align-items:flex-start}}

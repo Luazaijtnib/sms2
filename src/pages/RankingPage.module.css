@@ -1,0 +1,50 @@
+.page{display:flex;flex-direction:column;gap:22px;animation:fadeUp 0.5s ease both}
+.loading{display:flex;flex-direction:column;align-items:center;justify-content:center;height:60vh;gap:16px;color:var(--text3)}
+.topRow{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.pageTitle{font-family:var(--font);font-size:1.4rem;font-weight:800;color:var(--text)}
+.pageSub{font-size:0.8rem;color:var(--text3);margin-top:4px}
+.myRankCard{background:var(--surface);border:1px solid rgba(79,142,247,0.3);border-radius:var(--r);padding:14px 20px;text-align:center;animation:pulseGlow 2s infinite}
+.myRankLbl{font-size:0.72rem;color:var(--text2);display:block;text-transform:uppercase;letter-spacing:0.06em}
+.myRankVal{font-family:var(--font);font-size:2rem;font-weight:800;background:linear-gradient(135deg,var(--gold),#f97316);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block}
+.myRankPts{font-size:0.78rem;color:var(--gold)}
+/* Podium */
+.podiumWrap{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px}
+.podiumTitle{font-family:var(--font);font-weight:700;font-size:0.9rem;color:var(--text);text-align:center;margin-bottom:24px;text-transform:uppercase;letter-spacing:0.08em}
+.podium{display:flex;align-items:flex-end;justify-content:center;gap:20px;flex-wrap:wrap}
+.podiumCard{display:flex;flex-direction:column;align-items:center;gap:6px;animation:rankPop 0.6s ease both}
+.podiumCrown{font-size:1.5rem;animation:float 2s ease-in-out infinite}
+.podiumMedal{font-size:1.4rem}
+.podiumAvatar{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font);font-weight:800;font-size:1.1rem;color:white;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,0.3)}
+.podiumName{font-family:var(--font);font-weight:700;font-size:0.875rem;color:var(--text)}
+.podiumPts{font-size:0.78rem;color:var(--gold)}
+.podiumBar{width:70px;border-radius:6px 6px 0 0;display:flex;align-items:center;justify-content:center;margin-top:4px}
+.podiumBar span{font-family:var(--font);font-weight:800;font-size:0.8rem;color:rgba(255,255,255,0.8);padding-bottom:6px}
+/* Leaderboard */
+.leaderboard{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
+.lbHead{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--border);background:var(--surface)}
+.lbTitle{font-family:var(--font);font-weight:700;font-size:0.95rem;color:var(--text)}
+.lbSub{font-size:0.78rem;color:var(--text3)}
+.lbRow{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid rgba(120,180,255,0.05);transition:all 0.2s;animation:fadeUp 0.4s ease both}
+.lbRow:last-child{border-bottom:none}
+.lbRow:hover{background:rgba(79,142,247,0.03)}
+.lbRowMe{background:rgba(79,142,247,0.05);border-left:3px solid var(--accent)}
+.lbRank{width:36px;text-align:center;flex-shrink:0}
+.lbMedal{font-size:1.4rem}
+.lbNum{font-family:var(--font);font-size:0.9rem;font-weight:700;color:var(--text3)}
+.lbAvatar{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font);font-weight:700;font-size:0.85rem;color:white;flex-shrink:0;overflow:hidden}
+.lbInfo{flex:1;min-width:0}
+.lbName{font-size:0.9rem;font-weight:600;color:var(--text);display:flex;align-items:center;gap:6px;margin-bottom:2px}
+.youBadge{background:rgba(79,142,247,0.15);color:var(--accent);font-size:0.65rem;font-weight:700;padding:1px 6px;border-radius:4px}
+.lbMeta{font-size:0.72rem;color:var(--text3);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.titleBadge{font-size:0.68rem;font-weight:600;padding:2px 8px;border-radius:5px}
+.lbStats{display:flex;gap:16px;flex-shrink:0}
+.lbStatItem{display:flex;flex-direction:column;align-items:center;gap:1px}
+.lbStatV{font-family:var(--font);font-size:0.85rem;font-weight:700;color:var(--text)}
+.lbStatL{font-size:0.65rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.04em}
+.lbPoints{display:flex;flex-direction:column;align-items:flex-end;flex-shrink:0}
+.lbPtsVal{font-family:var(--font);font-size:1rem;font-weight:800;color:var(--gold)}
+.lbPtsLbl{font-size:0.65rem;color:var(--text3)}
+.empty{padding:50px 20px;text-align:center;color:var(--text3)}
+.emptyIcon{font-size:3rem;margin-bottom:12px}
+.empty p{font-size:0.9rem;color:var(--text2)}
+@media(max-width:600px){.lbStats{display:none}.lbRow{gap:10px;padding:12px 14px}}

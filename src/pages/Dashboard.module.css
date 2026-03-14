@@ -1,0 +1,71 @@
+.page{display:flex;flex-direction:column;gap:20px;animation:fadeUp 0.5s ease both}
+.loading{display:flex;flex-direction:column;align-items:center;justify-content:center;height:60vh;gap:16px;color:var(--text3)}
+.loadSpinner{width:40px;height:40px;border:3px solid var(--surface2);border-top-color:var(--accent);border-radius:50%;animation:spin 0.8s linear infinite}
+/* Ticker */
+.tickerWrap{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:10px 16px;display:flex;align-items:center;gap:10px;overflow:hidden}
+.tickerLabel{font-size:0.75rem;font-weight:600;color:var(--accent);white-space:nowrap;flex-shrink:0}
+.tickerTrack{flex:1;overflow:hidden;position:relative}
+.tickerInner{display:inline-block;white-space:nowrap;font-size:0.82rem;color:var(--text2);animation:ticker 30s linear infinite}
+.tickerInner:hover{animation-play-state:paused}
+/* Hero */
+.hero{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-40px;right:-40px;width:200px;height:200px;background:radial-gradient(circle,rgba(79,142,247,0.08),transparent 70%);pointer-events:none}
+.heroLeft{flex:1}
+.greetRow{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.greetEmoji{font-size:1.4rem}
+.greetTxt{font-size:1rem;color:var(--text2)}
+.heroName{font-family:var(--font);font-size:clamp(1.4rem,4vw,2rem);font-weight:800;color:var(--text);margin-bottom:10px;line-height:1.2}
+.roleBadge{font-size:0.72rem;font-weight:700;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:0.07em;display:inline-block}
+.pointsRow{display:flex;align-items:center;gap:6px;margin-top:10px}
+.pointsStar{font-size:1.1rem}
+.pointsVal{font-family:var(--font);font-size:1.4rem;font-weight:800;color:var(--gold)}
+.pointsLbl{font-size:0.8rem;color:var(--text3)}
+.heroAvatar{width:80px;height:80px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font);font-weight:800;font-size:1.6rem;color:white;flex-shrink:0;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,0.3)}
+/* Stats */
+.statsGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.statCard{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:18px 16px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;transition:all 0.3s;animation:fadeUp 0.5s ease both}
+.statCard:hover{border-color:var(--c,var(--accent));transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,0.3)}
+.statIcon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.statVal{font-family:var(--font);font-size:1.6rem;font-weight:800;color:var(--text);line-height:1}
+.statLbl{font-size:0.75rem;color:var(--text2)}
+/* Overdue */
+.overdueBox{background:rgba(244,63,94,0.08);border:1px solid rgba(244,63,94,0.25);border-radius:var(--r);padding:14px 18px;display:flex;align-items:center;gap:10px;font-size:0.875rem;color:#f87171;flex-wrap:wrap}
+.overdueBtn{margin-left:auto;background:rgba(244,63,94,0.15);border:1px solid rgba(244,63,94,0.3);color:#f87171;padding:5px 14px;border-radius:6px;font-size:0.8rem;cursor:pointer;transition:all 0.2s;white-space:nowrap}
+.overdueBtn:hover{background:rgba(244,63,94,0.25)}
+/* Grid */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+/* Panel */
+.panel{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:18px}
+.panelHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.panelTitle{font-family:var(--font);font-weight:700;font-size:0.9rem;color:var(--text)}
+.panelLink{background:none;border:none;color:var(--accent);font-size:0.78rem;cursor:pointer;transition:color 0.2s}
+.panelLink:hover{color:var(--accent3)}
+/* Task rows */
+.taskRow{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(120,180,255,0.05)}
+.taskRow:last-child{border-bottom:none}
+.taskDot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.taskBody{flex:1;min-width:0}
+.taskName{font-size:0.85rem;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.taskMeta{font-size:0.72rem;color:var(--text3);margin-top:2px}
+.taskStatus{font-size:0.7rem;font-weight:600;padding:2px 8px;border-radius:6px;white-space:nowrap;flex-shrink:0}
+/* Info */
+.infoList{display:flex;flex-direction:column;gap:10px}
+.infoRow{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1px solid rgba(120,180,255,0.05)}
+.infoRow:last-child{border-bottom:none;padding-bottom:0}
+.infoL{font-size:0.75rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.05em}
+.infoV{font-size:0.85rem;color:var(--text);font-weight:500;max-width:200px;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* Table */
+.tableWrap{overflow-x:auto}
+.table{width:100%;border-collapse:collapse;font-size:0.85rem}
+.table th{text-align:left;padding:10px 12px;color:var(--text3);font-size:0.72rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid var(--border)}
+.table td{padding:10px 12px;color:var(--text);border-bottom:1px solid rgba(120,180,255,0.05)}
+.table tr:last-child td{border-bottom:none}
+.table tr:hover td{background:var(--surface)}
+.empty{text-align:center;padding:24px;color:var(--text3);font-size:0.85rem}
+@media(max-width:768px){
+  .grid2{grid-template-columns:1fr}
+  .statsGrid{grid-template-columns:repeat(2,1fr)}
+  .heroName{font-size:1.3rem}
+  .heroAvatar{width:60px;height:60px;font-size:1.2rem}
+}
+@media(max-width:400px){.statsGrid{grid-template-columns:1fr 1fr}}

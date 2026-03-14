@@ -1,0 +1,53 @@
+.page{display:flex;flex-direction:column;gap:20px;animation:fadeUp 0.5s ease both}
+.loading{display:flex;flex-direction:column;align-items:center;justify-content:center;height:60vh;gap:16px;color:var(--text3)}
+.topRow{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.pageTitle{font-family:var(--font);font-size:1.4rem;font-weight:800;color:var(--text)}
+.pageSub{font-size:0.8rem;color:var(--text3);margin-top:4px}
+.addBtn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:white;padding:10px 20px;border-radius:10px;font-size:0.875rem;font-weight:700;font-family:var(--font);transition:all 0.2s;box-shadow:0 4px 12px rgba(79,142,247,0.25)}
+.addBtn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(79,142,247,0.35)}
+.successBox{display:flex;gap:8px;align-items:center;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.22);border-radius:10px;padding:11px 14px;font-size:0.85rem;color:#34d399;animation:fadeIn 0.3s ease}
+.errorBox{display:flex;gap:8px;align-items:center;background:rgba(244,63,94,0.08);border:1px solid rgba(244,63,94,0.22);border-radius:10px;padding:11px 14px;font-size:0.85rem;color:#f87171;margin-bottom:14px;animation:fadeIn 0.3s ease}
+.formCard{background:var(--bg2);border:1px solid rgba(79,142,247,0.2);border-radius:var(--r);padding:22px;animation:fadeUp 0.3s ease both}
+.formTitle{font-family:var(--font);font-weight:700;font-size:1rem;color:var(--text);margin-bottom:16px}
+.form{display:flex;flex-direction:column;gap:14px}
+.formRow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:5px}
+.lbl{font-size:0.72rem;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:0.06em}
+.inp,.sel,.textarea{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 13px;color:var(--text);font-size:0.875rem;font-family:var(--font-body);transition:all 0.2s}
+.inp:focus,.sel:focus,.textarea:focus{border-color:var(--accent);background:var(--surface2);outline:none;box-shadow:0 0 0 3px rgba(79,142,247,0.1)}
+.inp::placeholder,.textarea::placeholder{color:var(--text3)}
+.sel{cursor:pointer;appearance:none}
+.sel option{background:var(--bg2)}
+.textarea{resize:vertical;min-height:80px}
+.submitBtn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:white;padding:11px;border-radius:10px;font-size:0.9rem;font-weight:700;font-family:var(--font);transition:all 0.2s;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;box-shadow:0 4px 12px rgba(79,142,247,0.2)}
+.submitBtn:hover:not(:disabled){transform:translateY(-1px)}
+.submitBtn:disabled{opacity:0.7;cursor:not-allowed}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.fSel{background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:8px 13px;color:var(--text);font-size:0.82rem;font-family:var(--font-body);cursor:pointer;min-width:150px}
+.fSel:focus{outline:none;border-color:var(--accent)}
+.fSel option{background:var(--bg2)}
+.countBadge{font-size:0.78rem;color:var(--text3);margin-left:4px}
+.empty{text-align:center;padding:60px 20px;background:var(--bg2);border:1px solid var(--border);border-radius:var(--r)}
+.emptyIcon{font-size:3rem;margin-bottom:12px}
+.empty p{font-size:0.95rem;color:var(--text2);margin-bottom:4px}
+.empty span{font-size:0.8rem;color:var(--text3)}
+.taskGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.taskCard{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:10px;transition:all 0.2s;animation:fadeUp 0.4s ease both;border-left:3px solid var(--sc,var(--border))}
+.taskCard:hover{border-color:var(--sc,var(--accent));transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.3)}
+.taskCardHead{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.taskCardLeft{display:flex;align-items:center;gap:10px}
+.studentAv{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--accent2),var(--accent));display:flex;align-items:center;justify-content:center;font-family:var(--font);font-weight:700;font-size:0.75rem;color:white;flex-shrink:0;overflow:hidden}
+.studentName{font-size:0.875rem;font-weight:600;color:var(--text)}
+.studentRoll{font-size:0.72rem;color:var(--text3)}
+.cardBadges{display:flex;gap:6px;flex-wrap:wrap}
+.priorityBadge,.statusBadge{font-size:0.68rem;font-weight:700;padding:2px 8px;border-radius:6px;text-transform:uppercase;letter-spacing:0.04em}
+.taskTitle{font-size:0.95rem;font-weight:700;color:var(--text);font-family:var(--font)}
+.taskDesc{font-size:0.8rem;color:var(--text2);line-height:1.5}
+.taskDates{display:flex;justify-content:space-between;font-size:0.75rem;color:var(--text3);flex-wrap:wrap;gap:4px}
+.delayReason{background:rgba(244,63,94,0.07);border:1px solid rgba(244,63,94,0.18);border-radius:8px;padding:8px 12px;font-size:0.78rem;color:#f87171}
+.delayReason span{font-weight:700}
+.taskCardFoot{display:flex;align-items:center;justify-content:space-between;padding-top:8px;border-top:1px solid rgba(120,180,255,0.06)}
+.assignedBy{font-size:0.72rem;color:var(--text3)}
+.delBtn{background:rgba(244,63,94,0.07);border:1px solid rgba(244,63,94,0.18);color:#f87171;padding:4px 10px;border-radius:6px;font-size:0.72rem;cursor:pointer;transition:all 0.2s}
+.delBtn:hover{background:rgba(244,63,94,0.15)}
+@media(max-width:600px){.formRow{grid-template-columns:1fr}.taskGrid{grid-template-columns:1fr}}
